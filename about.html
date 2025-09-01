@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About us</title>
+  <link rel="stylesheet" href="indexstyl.css">
+
+  <style>
+
+    /* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body and General Styles */
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+ 
+}
+
+.about-section {
+  padding: 50px 20px;
+}
+
+.about-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+}
+
+.about-image img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+.image-credit {
+  font-size: 0.8rem;
+  margin-top: 10px;
+  color: #777;
+}
+
+.about-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.about-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.about-content p {
+  margin-bottom: 15px;
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.about-content ul {
+  padding-left: 20px;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.about-content ul li {
+  margin-bottom: 8px;
+}
+
+.info-box {
+  background-color: #f7f7f7;
+  padding: 20px;
+  border-radius: 20px;
+  margin-top: 25px;
+  color: #333;
+}
+
+.info-box a {
+  color: #4a148c;
+  text-decoration: none;
+}
+
+.info-box a:hover {
+  text-decoration: underline;
+}
+
+/* /////////////////////////////////////////////// */
+
+.important-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.important-note {
+  background-color: #fff4e5;
+  border-left: 6px solid #ff9800;
+  padding: 20px 30px;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #4a3c1a;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  max-width: 600px;
+  text-align: center;
+}
+
+.highlight-word {
+  background-color: #ffd180;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+  color: #5c3a00;
+}
+li {
+  list-style: none;
+}
+.logo{
+    width: 7%;
+   
+}
+header {
+
+  padding: 5px 40px 2px 40px;
+ 
+}
+.footer_logo{
+    width: 160px;
+}
+
+@media (max-width: 768px) {
+
+  /* ============ NAVBAR ============ */
+
+  .logo{
+    width: 9.3%;
+   
+}
+
+ .menu-icon {
+    display: block;
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+  }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #333;
+    width: 100%;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    padding: 10px 0;
+    z-index: 1000;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a{
+    margin: 10px 20px;
+  }
+  .about-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content {
+    max-width: 100%;
+  }
+
+  .about-content h1 {
+    font-size: 2rem;
+  }
+ /* footer section */
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    gap: 30px;
+  }
+
+  .footer-about,
+  .footer-categories,
+  .footer-newsletter {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .footer-categories .category-columns {
+    flex-direction: column;
+    
+  }
+
+  .footer-newsletter input[type="text"],
+  .footer-newsletter input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    box-sizing: border-box;
+  }
+
+  .footer-newsletter button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+  } 
+}
+
+@media (max-width: 360px) {
+  
+    .logo{
+    width: 23%;
+   
+}
+}
+
+  </style>
+</head>
+<body>
+
+    <!-- section 1 -->
+<header>
+         <img src="logo_poto/logo_2.png" class="logo" alt="logo image">
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+        <nav class="nav-links" id="navLinks">
+            
+            <a href="index.php">Home</a>
+            <a href="about.html">About us</a>
+          
+       
+        </nav>
+    </header>
+
+
+  <section class="about-section">
+    <div class="about-wrapper">
+      
+      <div class="about-image">
+        <img src="photo/aboutimg.jpg">
+       
+      </div>
+
+      <div class="about-content">
+        <h1>About us</h1>
+        <p>
+         Greetings and thanks for visiting our blog!  We are a group of who are passionate about examining concepts and disseminating what we discover. 
+        </p>
+        <p>
+             This site is a gathering place for inquisitive minds about everything from technology and programming to culture, creativity, and daily life.  We discuss a variety of subjects together, such as:</p>
+        <ul>
+          <li>💻 Technology</li>
+          <li>🧠 Programming</li>
+          <li>🎨 Designs</li>
+          <li>🌱 Life & Health</li>
+          <li>🌍 Culture & History</li>
+          <li>📚 Education</li>
+          <li>🪙 Cryptocurrency</li>
+          <li>🍲 Food</li>
+        </ul>
+        <p>
+            We hope you discover something that speaks to you, whether your goal is to learn something new, investigate various viewpoints, or just take a moment to think.</p>
+
+        <div class="info-box">
+          <p>📬 Want to connect?</p>
+          <p>Email me at <a href="mailto:youremail@example.com">rupasinghekrishan28@gmail.com</a></p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+<div class="important-wrapper">
+  <div class="important-note">
+    <strong>Important:</strong> If you want to read all the blog posts, go to the <span class="highlight-word">Home page </span>, please <span class="highlight-word">sign up</span> and <span class="highlight-word">login</span>.
+  </div>
+</div>
+
+
+  <!-- Footer section eka  -->
+
+        <footer class="footer">
+        <div class="footer-container">
+            <!-- Left Section - Company Info -->
+            <div class="footer-about">
+                 <img src="logo_poto/logo_2.png" class="footer_logo" alt="footer_image">
+                <p>Read interesting, fun, educational <br>and more in various categories</p>
+              
+            </div>
+
+            <!-- Middle Section - Categories -->
+            <div class="footer-categories">
+                <h3>Categories</h3>
+                <div class="category-columns">
+                    <ul>
+                    <li> Technology</li>
+                     <li>Programming</li>
+                     <li>Designs </li>
+                     <li>Life</li>
+                     <li>Health</li>
+                     <li>Culture</li>
+                    </ul>
+
+                    <ul>
+                    <li>History</li>
+                    <li>Education</li>
+                    <li>Cryptocurrency</li>
+                    <li>Food</li>
+                        
+                    </ul>
+                </div>
+            </div>
+ <!-- Right Section - Newsletter -->
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+
+                <form action="subscribe.php" method="POST">
+    <input type="email" name="email" placeholder="Email address" required>
+    <button type="submit">Subscribe →</button>
+        </form>
+
+            </div>
+        </div>
+
+        <!-- Bottom Section - Social Media -->
+        <div class="footer-bottom">
+            <p>Copyright ©2025 | All Right Reserved</p>
+          
+        </div>
+    </footer>
+
+    <script>
+         /////////////  navbar ///////////
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+  }
+    </script>
+</body>
+</html>
